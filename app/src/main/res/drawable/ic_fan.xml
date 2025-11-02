@@ -1,0 +1,36 @@
+<!-- res/drawable/ic_fan.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- circle hub -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M50,50 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+
+    <!-- 3 blades -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M50,50 L80,35 c4,-2 5,-8 1,-11 c-4,-3 -9,-2 -13,0 L50,25 z"/>
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M50,50 L20,35 c-4,-2 -5,-8 -1,-11 c4,-3 9,-2 13,0 L50,25 z"
+        android:rotation="120"
+        android:pivotX="50"
+        android:pivotY="50"/>
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M50,50 L80,35 c4,-2 5,-8 1,-11 c-4,-3 -9,-2 -13,0 L50,25 z"
+        android:rotation="240"
+        android:pivotX="50"
+        android:pivotY="50"/>
+
+    <!-- decorative outer ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#78909C"
+        android:strokeWidth="2"
+        android:pathData="M50,10 A40,40 0 1,1 49.999,10"/>
+</vector>
